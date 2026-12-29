@@ -1,0 +1,6 @@
+{
+  "name": "Cinder",
+  "description": "Extract audio and video from YouTube links across 24 formats from MP3 to 8K.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
